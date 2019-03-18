@@ -65,50 +65,135 @@
 * The following graph contains Iris service which will apply on the project but can be other services.
 <br>
 
-![](https://github.com/a190884810/CS5551/blob/master/increment%201/图片%203.png?raw=true)
+https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_11.png?raw=true
 <br>
 
-* In addition, we will also consider some APIs of web-service in the spreadsheets.
+* For this increment we mainly concern about the model deployment instead of some other detail processing.
 
 ## Deployment
-* Snip of the deployment on the mobile-phone
+* code snip for the UI interface
 
-* The interface of the app
-* Containing 5 tab pages
+* Webpage outlook
+* Containing the introduction of the website, the login/out service and the model selection in the menu navigation bar.
 <br>
 
-![](https://github.com/a190884810/CS5551/blob/master/increment%201/图片%204.png?raw=true)
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190318_15.png?raw=true)
 <br>
 
-* Login page
+* Sign in/Sign up page
 <br>
 
-![](https://github.com/a190884810/CS5551/blob/master/L4/screenshot/Snip20190224_23.png?raw=true)
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190318_16.png?raw=true)
 <br>
 
-* Register Page
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190318_17.png?raw=true)
+
 <br>
 
-![](https://github.com/a190884810/CS5551/blob/master/L4/screenshot/Snip20190224_24.png?raw=true)
+* Footer of the website
 <br>
 
-* Showing loading
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190318_18.png?raw=true)
 <br>
 
-![](https://github.com/a190884810/CS5551/blob/master/L4/screenshot/Snip20190224_25.png?raw=true)
+* Drop down bar
 <br>
 
-* Successfully log in
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190318_19.png?raw=true)
 <br>
 
-![](https://github.com/a190884810/CS5551/blob/master/L4/screenshot/Snip20190224_27.png?raw=true)
+* Flask server setting
 <br>
 
-* The home page for testing
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190318_19.png?raw=true)
 <br>
 
-![](https://github.com/a190884810/CS5551/blob/master/L4/screenshot/Snip20190224_28.png?raw=true)
+* Testing an easy model on the flask interface, get the accuracy of the model
 <br>
+
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_3.png?raw=true)
+<br>
+
+* Run the model trained above to get the prediction result
+<br>
+
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_4.png?raw=true)
+<br>
+
+* Init the model after running the file
+<br>
+
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_5.png?raw=true)
+<br>
+
+* The UI design for the model page
+* Binding the value from the user input to deliver it to the backend server
+<br>
+
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_7.png?raw=true)
+<br>
+
+* Input binding in the prediction region
+<br>
+
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_8.png?raw=true)
+<br>
+
+* Using the pie chart to visualise the output we got
+<br>
+
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_9.png?raw=true)
+<br>
+
+* Iris service
+* After observing the change of the data binder, it will pass the value from the observer to the server for model processing.
+<br>
+
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_11.png?raw=true)
+<br>
+
+* Defining the model of the Iris class properties/attributes.
+<br>
+
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_13.png?raw=true)
+<br>
+
+### Deploying into the web
+
+* The Main page include basic UI for users
+<br>
+
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_23.png?raw=true)
+<br>
+
+* Sub page for feature
+<br>
+
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_25.png?raw=true)
+<br>
+
+* Model bar, currently include the test model
+<br>
+
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_27.png?raw=true)
+<br>
+
+* The Test model page connect with the backend model by Flask
+<br>
+
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_20.png?raw=true)
+<br>
+
+* Modify the parameter to refine the accuracy of the training model
+<br>
+
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_21.png?raw=true)
+<br>
+
+* Plug in the data you have into the prediction panel, it will return the prediction result in the pie bar
+<br>
+
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_22.png?raw=true)
 <br>
 
 ## Project Management
@@ -117,32 +202,31 @@
 <br>
 
 * work completed:
-    - The basic elements in the web with angular and mobile-application with ionic
-    - Research of potential APIs
-    - Direction of the future
+    - The framework of deploying a simple model on the website and getting feedback from it
+    - UI built
+    - Progress win
 * Responsibilities
-    - Everyone is working good. No evaluation needs to be explicitly made, when everyone was working so hard in the team
-    - No explicit split, but we got contributions from every member.
+    - Tian and Khalid are focusing on the deep learning part (backend), Chen and Corey is working on the Frontend
+    - Having meeting each week, Chen is documenting each scrum meeting's work.
 * Time taken (#hours)
-    - Flex time management
-    - Online contact 2hr/week
+    - Fix time commitment for attending the team project meeting every week.
+    - Discuss online for daily work.
 * Work to be completed:
-    - There is still a long way to go, that is just the beginning
+    - After the first model, we will transplant the deep learning models provided by the instructor into the current program. We may focus more on characteristic of deep learning models, and try to retrieve more feedback from the deployment. Like using a cloud database to store the data and get something shown up.
     - Responsibility 
-          - As the leader, I will manage all my members to move forward and make progress.
-          - Khalid will help Tian more on model deployment
-          - Chen will focus on APIs stuff
-          - Corey will focus on the provider and the global unit-testing
+          - Leader Tian will keep assigning work and supervise the progress of the project
+          - Khalid will learn more on database and deep learning model
+          - Chen will follow up the deep learning model
+          - Corey will adjust the frontend part
     - Time to be taken is hard to be estimated.
 
 <br><br><br>
 
 ## Bibliography
 ### Link
-* https://umkc.app.box.com/s/fx9eawmxsjadybwx8yowhteokit4wz6u
-* https://github.com/a190884810/CS5551/wiki/Lab-4/_edit
-* https://zhuanlan.zhihu.com/p/40323985
+* https://blog.csdn.net/u011311291/article/details/79963831
+* https://segmentfault.com/a/1190000015640618
 * https://github.com/tensorflow/tfjs-examples
-* https://zhuanlan.zhihu.com/p/38201637
-* https://js.tensorflow.org/tutorials/
-* https://www.tensorflow.org/lite
+### Related work
+* https://github.com/cjdw94/CS-5551-Project-4/blob/master/individual%20report_2/cdoss_individ_it_2_report.md
+* https://github.com/cjdw94/CS-5551-Project-4/blob/master/individual%20report_2/report.docx

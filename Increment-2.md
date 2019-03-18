@@ -163,37 +163,37 @@ https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_11.
 * The Main page include basic UI for users
 <br>
 
-![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_23.png?raw=true)
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190318_23.png?raw=true)
 <br>
 
 * Sub page for feature
 <br>
 
-![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_25.png?raw=true)
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190318_25.png?raw=true)
 <br>
 
 * Model bar, currently include the test model
 <br>
 
-![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_27.png?raw=true)
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190318_27.png?raw=true)
 <br>
 
 * The Test model page connect with the backend model by Flask
 <br>
 
-![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_20.png?raw=true)
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190318_20.png?raw=true)
 <br>
 
 * Modify the parameter to refine the accuracy of the training model
 <br>
 
-![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_21.png?raw=true)
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190318_21.png?raw=true)
 <br>
 
 * Plug in the data you have into the prediction panel, it will return the prediction result in the pie bar
 <br>
 
-![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_22.png?raw=true)
+![](https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190318_22.png?raw=true)
 <br>
 
 ## Project Management

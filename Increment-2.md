@@ -197,8 +197,11 @@ https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_11.
 <br>
 
 ## Project Management
+
 <br>
+
 ### status report
+
 <br>
 
 * work completed:

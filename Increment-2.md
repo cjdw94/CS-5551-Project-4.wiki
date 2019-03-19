@@ -1,7 +1,7 @@
 # CSEE 5540 0001 Special Topics Spring 2019
 <br><br>
 
-## PROJECT INCREMENT -1 
+## PROJECT INCREMENT -2 
 
 ### Team members:
 * Xie, Tiancheng class ID: 25
@@ -22,8 +22,8 @@
 
 ## Detail Design of Features
 
-* For the increment 2, we have concluded what we have learnt in the increment 1 and generate new idea from what we have learnt during increment 2.
-    - For the front-end framework we would prefer using Angular as the main one. 
+* For the increment 2, we have concluded what we have learnt in the increment 1 and generate a new idea from what we have learnt during increment 2.
+    - For the front-end framework, we would prefer using Angular as the main one. 
     - For the back-end support, we would like to use flask as the model API which connects python to the Angular.
     - Using Docker as the framework for testing whether API can be deployed or not.
 * From the past few weeks, we have learned the following things
@@ -39,7 +39,7 @@
 <br>
 
 * User story
-* As a user I would like to search the model I want in the site and then upload my own data to get the accuracy result.
+* As a user I would like to search the model I want in the site and then upload my own data to get the accurate result.
 
 ## Unit Testing
 * For each part in the project, we have separate responsibility on each team members. Tian will focus on the model deployment debugging, Chen is the UI tester, Corey will be the reporter. After the scrum meeting, each member has to show their achievement on their own part, discuss with the teammate to see if he has come with any obstacle or not.
@@ -50,10 +50,10 @@
 
 ## Implementation
 
-* For Increment 2, the first time we try to deploy the model on our website, we connect the testing machine learning model to the our UI, which is the simplest one called Iris. The APIs is built by Flask, a light weight framework for API interface. It returns us some great output which indicates a correct direction to the final product. It will be shown in the snip of the code.
+* For Increment 2, the first time we try to deploy the model on our website, we connect the testing machine learning model to our UI, which is the simplest one called Iris. The APIs is built by Flask, a lightweight framework for API interface. It returns us some great output which indicates a correct direction to the final product. It will be shown in the snip of the code.
 <br>
 
-* Furthermore, we are trying to covert the special case to a lot more complicated cases. It means we will have to generalise the model we are using, spread it out to the deep-learning models and add up more features on them. We will hope to see more output in the Increment 3.
+* Furthermore, we are trying to covert the special case to a lot more complicated cases. It means we will have to generalize the model we are using, spread it out to the deep-learning models and add up more features on them. We will hope to see more output in the Increment 3.
 <br>
 
 * source code:
@@ -210,15 +210,15 @@ https://github.com/cjdw94/CS-5551-Project-4/blob/master/image_2/Snip20190317_11.
     - Progress win
 * Responsibilities
     - Tian and Khalid are focusing on the deep learning part (backend), Chen and Corey is working on the Frontend
-    - Having meeting each week, Chen is documenting each scrum meeting's work.
+    - Having met each week, Chen is documenting each scrum meeting's work.
 * Time taken (#hours)
     - Fix time commitment for attending the team project meeting every week.
     - Discuss online for daily work.
 * Work to be completed:
-    - After the first model, we will transplant the deep learning models provided by the instructor into the current program. We may focus more on characteristic of deep learning models, and try to retrieve more feedback from the deployment. Like using a cloud database to store the data and get something shown up.
+    - After the first model, we will transplant the deep learning models provided by the instructor into the current program. We may focus more on the characteristic of deep learning models, and try to retrieve more feedback from the deployment. Like using a cloud database to store the data and get something shown up.
     - Responsibility 
           - Leader Tian will keep assigning work and supervise the progress of the project
-          - Khalid will learn more on database and deep learning model
+          - Khalid will learn more about the database and deep learning model
           - Chen will follow up the deep learning model
           - Corey will adjust the frontend part
     - Time to be taken is hard to be estimated.
